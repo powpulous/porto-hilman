@@ -2,9 +2,11 @@
 
 > Dual-branch deep learning pipeline combining **MobileNetV2** (local texture features) and **Vision Transformer** (global patch attention) to classify **38 plant disease classes** from the **PlantVillage** dataset.
 
-[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white]
-[https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white]
-[https://img.shields.io/badge/Mixed_Precision-float16-8A2BE2?style=for-the-badge]
+<p>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mixed_Precision-float16-8A2BE2?style=for-the-badge" />
+</p>
 
 ## 🧠 Dual-Branch Architecture
 
