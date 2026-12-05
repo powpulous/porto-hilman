@@ -43,5 +43,5 @@ flowchart LR
 - **End-to-End Check:** Configured client PCs in both domains and verified bidirectional ICMP `ping` connectivity.
 
 ## 📁 Files
-- [`Check this report`](./PJK2_7_hilman%20amirul%20haq_544609.pdf) — Technical documentation (25 pages)
+- [`PJK2_7_hilman amirul haq_544609.pdf`](./PJK2_7_hilman%20amirul%20haq_544609.pdf) — Technical documentation (25 pages)
 - [`PJK2-7.docx`](./PJK2-7.docx) — Configuration notes

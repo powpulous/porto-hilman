@@ -24,4 +24,4 @@
 
 ## 📁 Files
 - [`simulation/544609_Perancangan & Design Jaringan Sistem U Bank_Hilman.pkt`](./simulation/544609_Perancangan%20%26%20Design%20Jaringan%20Sistem%20U%20Bank_Hilman.pkt) — Cisco Packet Tracer simulation
-- [`Check this report`](./report/544609_Hilman_Week%209_RI4B1_PPJ.pdf) — Full design specification (32 pages)
+- [`report/544609_Hilman_Week 9_RI4B1_PPJ.pdf`](./report/544609_Hilman_Week%209_RI4B1_PPJ.pdf) — Full design specification (32 pages)

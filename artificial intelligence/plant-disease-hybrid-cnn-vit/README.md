@@ -32,4 +32,4 @@ flowchart LR
 > Designed for **Google Colab (GPU runtime)** with automatic PlantVillage dataset download and Google Drive checkpointing (`.keras`).
 
 ## 📁 Source Code
-- [`Check this code`](./hybrid_cnn_vit_plant_disease.py)
+- [`hybrid_cnn_vit_plant_disease.py`](./hybrid_cnn_vit_plant_disease.py)
