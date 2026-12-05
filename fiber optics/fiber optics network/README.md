@@ -19,4 +19,4 @@
 > **Key Finding:** Using a passive `1:2` optical splitter with continuous-mode media converters causes **optical collision** (2 clients lose connectivity) and an **optical capture effect** (only the dominant link passes traffic).
 
 ## 📁 Files
-- [`SKSO_Unit5_Hilman Amirul Haq.pdf`](./SKSO_Unit5_Hilman%20Amirul%20Haq.pdf)
+- [`Check this report`](./SKSO_Unit5_Hilman%20Amirul%20Haq.pdf)

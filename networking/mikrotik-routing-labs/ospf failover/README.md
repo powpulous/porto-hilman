@@ -39,5 +39,5 @@ flowchart TD
 | **Simulated Outage** | `DOWN` (Disabled) | `30.1` (Distance 2) | Recursive check fails; traffic automatically shifts to backup `30.1` |
 
 ## 📁 Files
-- [`PJK2_8_hilman amirul haq_544609.pdf`](./PJK2_8_hilman%20amirul%20haq_544609.pdf) — Technical documentation (32 pages)
-- [`PJK2-failover.docx`](./PJK2-failover.docx) — Failover test notes
+- [`Check this report`](./PJK2_8_hilman%20amirul%20haq_544609.pdf) — Technical documentation (32 pages)
+- [`Failover test`](./PJK2-failover.docx) — Failover test notes

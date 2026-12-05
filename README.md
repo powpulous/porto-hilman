@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Hilman+Amirul+Haq+%F0%9F%91%8B;Network+%26+Infrastructure+Engineering+Student;Linux+SysAdmin+%7C+Fiber+Optics+%7C+Cloud+%26+AI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Hilman+Amirul+Haq+%F0%9F%91%8B;Network+%26+Infrastructure+Enthusiast;Linux+SysAdmin+%7C+Fiber+Optics+%7C+Cloud+%26+AI" alt="Typing SVG" />
 
 **Internet Engineering Technology @ Universitas Gadjah Mada** · Yogyakarta, Indonesia
 

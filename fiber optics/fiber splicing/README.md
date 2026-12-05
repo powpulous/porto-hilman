@@ -16,4 +16,4 @@
 - **Mechanical Splicing:** Tested power-free V-groove mechanical splice alignment.
 
 ## 📁 Files
-- [`Unit2_Kelompok 6_Report Prak.SKSO.pdf`](./Unit2_Kelompok%206_Report%20Prak.SKSO.pdf)
+- [`Check this report`](./Unit2_Kelompok%206_Report%20Prak.SKSO.pdf)
