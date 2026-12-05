@@ -1,12 +1,14 @@
-# 🌿 Hybrid MobileNetV2 + Vision Transformer — Plant Disease Classifier
+[🏠 Portfolio](../../) / [🧠 Artificial Intelligence](../) / **Plant Disease Hybrid CNN + ViT**
 
-> Dual-branch deep learning pipeline combining **MobileNetV2** (local texture features) and **Vision Transformer** (global patch attention) to classify **38 plant disease classes** from the **PlantVillage** dataset.
+# 🌿 Hybrid MobileNetV2 + Vision Transformer — Plant Disease Classifier
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Mixed_Precision-float16-8A2BE2?style=for-the-badge" />
 </p>
+
+> Dual-branch deep learning pipeline combining **MobileNetV2** (local texture features) and **Vision Transformer** (global patch attention) to classify **38 plant disease classes** from the **PlantVillage** dataset.
 
 ## 🧠 Dual-Branch Architecture
 
@@ -29,5 +31,5 @@ flowchart LR
 > [!TIP]
 > Designed for **Google Colab (GPU runtime)** with automatic PlantVillage dataset download and Google Drive checkpointing (`.keras`).
 
-## 📄 Source Code
-- [`Check this Code`](./hybrid_cnn_vit_plant_disease.py)
+## 📁 Source Code
+- [`hybrid_cnn_vit_plant_disease.py`](./hybrid_cnn_vit_plant_disease.py)
