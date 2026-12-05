@@ -1,75 +1,52 @@
-# Hi, I'm Hilman 👋
+# 👋 Hi, I'm Hilman Amirul Haq
 
-### Internet Engineering Technology Student | Aspiring Network & Infrastructure Engineer
+**Internet Engineering Technology Student @ Universitas Gadjah Mada | Aspiring Network & Infrastructure Engineer**
 
-Welcome to my technical portfolio repository.
+[[https://img.shields.io/badge/LinkedIn-hilman--amirul--haq-0A66C2?style=flat&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/hilman-amirul-haq)
+[[https://img.shields.io/badge/License-MIT-green.svg]](./LICENSE)
 
-I am an Internet Engineering Technology student at Universitas Gadjah Mada, interested in computer networking, network infrastructure, and Linux server administration. This repository serves as a collection of my academic practical work, technical documentation, and individual or team projects.
-
-My current focus is developing practical skills in network configuration, infrastructure management, and troubleshooting while building a stronger technical foundation through coursework and hands-on practice.
-
-## 🎯 Areas of Interest
-
-- **Network & Infrastructure:** Network fundamentals, IP addressing, subnetting, and network configuration.
-- **Linux Server Administration:** Server setup, network services, and basic system administration.
-- **Network Infrastructure:** Fiber optic communication systems and network connectivity testing.
-- **Software Quality Assurance:** UI testing and software quality practices through academic projects.
-
-## 🛠️ Technologies & Tools
-
-The following tools are part of my coursework, practical exercises, or ongoing learning:
-
-- **Networking:** Cisco Packet Tracer, MikroTik
-- **Operating Systems & Servers:** Ubuntu Server, Linux command-line interface
-- **Network Services:** BIND9 DNS, FTP, Squid Proxy, Samba
-- **Fiber Optics:** Optical Time-Domain Reflectometer (OTDR) and media converter laboratory exercises
-- **Design & Documentation:** Figma, Microsoft Office, Canva
-
-*The tools listed above reflect my learning and practical exposure, not a claim of professional-level proficiency in every technology.*
-
-## 📂 Projects & Technical Documentation
-
-This section will be updated as project documentation, implementation details, and supporting evidence are organized.
-
-| Project / Category | Description | Status |
-|---|---|---|
-| [SAPA Smart Gate](./SAPA-Smart-Gate/) | Existing project folder for a smart access-control project. Detailed documentation and individual contributions will be documented here. | Documentation to be reviewed |
-| Network Configuration & Simulation | Cisco Packet Tracer network simulations, addressing schemes, configurations, and connectivity testing. | Documentation pending |
-| MikroTik Configuration | Practical exercises involving router configuration and network services, based on verified work. | Documentation pending |
-| Linux Server Administration | Ubuntu Server practical work covering BIND9, FTP, Squid Proxy, and Samba. | Documentation pending |
-| Fiber Optic Testing | Fiber optic laboratory exercises involving OTDR, media converters, and measurement analysis. | Documentation pending |
-| Dashboard UI & Software QA | Academic dashboard project involving UI design and planned or ongoing QA documentation. | Documentation pending |
-
-> **Status note:** A project listed as documentation pending has not yet been presented as a completed portfolio case study. Project descriptions, technical details, and results will be updated based on available evidence and verified work.
-
-## 📘 What You Can Expect
-
-For each documented project, I aim to include relevant information such as:
-
-- Project objectives and scope
-- Network topology or system architecture
-- Tools and equipment used
-- Configuration steps and technical implementation
-- Testing procedures and actual results
-- Troubleshooting notes, where applicable
-- Lessons learned and project limitations
-
-The content will reflect the work performed, my individual contributions, and the evidence available for each project.
-
-## 🌱 Current Goals
-
-- Strengthen my practical networking and infrastructure knowledge.
-- Improve Linux server administration and troubleshooting skills.
-- Organize academic practical work into clear technical documentation.
-- Develop a portfolio for IT internship opportunities.
-- Continue learning through hands-on exercises and collaborative projects.
-
-## 📫 Connect With Me
-
-- **GitHub:** [@powpulous](https://github.com/powpulous)
-- **LinkedIn:** [Add your LinkedIn profile URL]
+Selamat datang di repositori portofolio teknis saya. Repositori ini mendokumentasikan proyek akademik, praktikum laboratorium, desain topologi jaringan, hingga administrasi server Linux yang saya kerjakan selama menempuh studi di **Teknologi Rekayasa Internet (TRI), Universitas Gadjah Mada**.
 
 ---
 
-*This portfolio is a work in progress and will be updated as I document additional practical exercises and projects.*
+## 📂 Struktur Portofolio & Proyek
 
+| Kategori | Proyek / Praktikum | Fokus & Tools | Direktori |
+| :--- | :--- | :--- | :--- |
+| **Networking** | MikroTik Routing Labs | Routing & layanan jaringan MikroTik | [`networking/mikrotik-routing-labs`](./networking/mikrotik-routing-labs) |
+| **Networking** | National Library Network Design | Desain topologi & pengalamatan IP | [`networking/national-library-network-design`](./networking/national-library-network-design) |
+| **Networking** | U-Bank Network Design | Simulasi jaringan Cisco Packet Tracer | [`networking/u-bank-network-design`](./networking/u-bank-network-design) |
+| **Linux Server** | DNS Server (BIND9) | Konfigurasi domain & name resolution | [`linux%20server/dns%20server%20bind9`](./linux%20server/dns%20server%20bind9) |
+| **Linux Server** | FTP Server | Layanan transfer file & laporan Unit 3 | [`linux%20server/ftp%20server`](./linux%20server/ftp%20server) |
+| **Linux Server** | Proxy Server (Squid) | Filtering akses & caching jaringan | [`linux%20server/proxy%20server%20squid`](./linux%20server/proxy%20server%20squid) |
+| **Linux Server** | Samba File Sharing | Berbagi file lintas sistem operasi | [`linux%20server/samba%20file%20sharing`](./linux%20server/samba%20file%20sharing) |
+| **Fiber Optics** | OTDR Measurement | Analisis redaman & jarak kabel optik | [`fiber%20optics/OTDR%20measurement`](./fiber%20optics/OTDR%20measurement) |
+| **Fiber Optics** | Fiber Optics Network | Implementasi & uji media converter | [`fiber%20optics/fiber%20optics%20network`](./fiber%20optics/fiber%20optics%20network) |
+| **Fiber Optics** | Fiber Splicing | Penyambungan & pengujian core optik | [`fiber%20optics/fiber%20splicing`](./fiber%20optics/fiber%20splicing) |
+| **IoT** | SAPA Smart Gate | Sistem kontrol akses cerdas berbasis IoT | [`internet%20of%20things/SAPA-Smart-Gate`](./internet%20of%20things/SAPA-Smart-Gate) |
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+- **Networking & Simulation:** Cisco Packet Tracer, MikroTik RouterOS
+- **OS & Linux Services:** Ubuntu Server, Linux CLI, BIND9 DNS, FTP, Squid Proxy, Samba
+- **Fiber Optics:** Optical Time-Domain Reflectometer (OTDR), Fusion Splicer, Media Converter
+- **Design, QA & Documentation:** Figma, UI Testing / Software QA, Canva, Microsoft Office
+
+---
+
+## 🎯 Bidang Minat
+
+- **Network & Infrastructure:** Perancangan topologi, subnetting, routing, dan troubleshooting konektivitas.
+- **Linux Server Administration:** Deployment, konfigurasi layanan jaringan, dan pengelolaan sistem server.
+- **Optical Communication:** Pengujian fisik jaringan serat optik dan analisis kualitas sambungan.
+- **Software Quality Assurance:** Pengujian antarmuka (UI) dan dokumentasi kualitas perangkat lunak.
+
+---
+
+## 📫 Kontak
+
+- **GitHub:** [@powpulous](https://github.com/powpulous)
+- **LinkedIn:** [Hilman Amirul Haq](https://www.linkedin.com/in/hilman-amirul-haq)
+- **Domisili:** Yogyakarta, Indonesia
